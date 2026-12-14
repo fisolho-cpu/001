@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6f3;
+    color: #26352c;
+}
+
+.navbar {
+    background: #176b45;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    background: white;
+    color: #176b45;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.navbar h2 {
+    font-size: 20px;
+}
+
+.navbar p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.card h1 {
+    color: #176b45;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background: #176b45;
+    color: white;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: 2px solid #b8dfc7;
+}
+
+.main-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #176b45;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.main-btn:hover {
+    background: #105333;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.dashboard-item {
+    background: #f3f7f4;
+    padding: 18px;
+    margin-top: 12px;
+    border-radius: 9px;
+    border-left: 4px solid #176b45;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}
