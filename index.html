@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KU Referee Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">KU</div>
+    <div>
+        <h2>KU Referee Booking</h2>
+        <p>ระบบบริหารจัดการและจองผู้ตัดสินกีฬา</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- สมัครสมาชิกและเข้าสู่ระบบ -->
+    <section id="authSection" class="card">
+
+        <h1 id="formTitle">สมัครสมาชิก</h1>
+        <p class="subtitle">มหาวิทยาลัยเกษตรศาสตร์</p>
+
+        <div class="tabs">
+            <button id="registerTab" class="active" onclick="showRegister()">
+                สมัครสมาชิก
+            </button>
+            <button id="loginTab" onclick="showLogin()">
+                เข้าสู่ระบบ
+            </button>
+        </div>
+
+        <!-- สมัครสมาชิก -->
+        <form id="registerForm">
+
+            <label>รหัสประจำตัว / รหัสนิสิต</label>
+            <input type="text" id="studentId" required
+                placeholder="กรอกรหัสประจำตัว">
+
+            <label>ชื่อ-นามสกุล</label>
+            <input type="text" id="fullName" required
+                placeholder="กรอกชื่อและนามสกุล">
+
+            <label>ประเภทบัญชี</label>
+            <select id="userRole">
+                <option value="ผู้ประสานงาน">ผู้ประสานงาน</option>
+                <option value="ผู้ตัดสิน">ผู้ตัดสิน</option>
+                <option value="ผู้ดูแลระบบ">ผู้ดูแลระบบ</option>
+            </select>
+
+            <label>รหัสผ่าน</label>
+            <input type="password" id="registerPassword"
+                required minlength="4" placeholder="กำหนดรหัสผ่าน">
+
+            <button type="submit" class="main-btn">
+                สมัครสมาชิก
+            </button>
+
+        </form>
+
+        <!-- เข้าสู่ระบบ -->
+        <form id="loginForm" class="hidden">
+
+            <label>รหัสประจำตัว / รหัสนิสิต</label>
+            <input type="text" id="loginId" required
+                placeholder="กรอกรหัสประจำตัว">
+
+            <label>รหัสผ่าน</label>
+            <input type="password" id="loginPassword"
+                required placeholder="กรอกรหัสผ่าน">
+
+            <button type="submit" class="main-btn">
+                เข้าสู่ระบบ
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="card hidden">
+
+        <h1>ยินดีต้อนรับ</h1>
+        <h2 id="userName"></h2>
+        <p id="userRole"></p>
+
+        <hr>
+
+        <h3>เมนูการใช้งาน</h3>
+
+        <div id="dashboardContent"></div>
+
+        <button onclick="logout()" class="logout-btn">
+            ออกจากระบบ
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    KU Referee Booking | Kasetsart University
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
